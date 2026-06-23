@@ -1,7 +1,7 @@
 # Unitree Go2 Otonom Navigasyon ve Engel Kaçınma (Codeep Teknik Case)
 
 Bu proje, Codeep Teknik Case çalışması kapsamında Unitree Go2 dört ayaklı robotunun simülasyon ortamında yönlendirilmesi, waypoint takibi yapması ve önüne çıkan engellerden otonom olarak kaçınarak hedefe ulaşmasını sağlamak amacıyla geliştirilmiştir.
-
+Demo Vİdeosu: https://youtu.be/i6edb6zwYQs
 ## 1. Kullanılan Teknolojiler ve Modeller
 - **Simülasyon Ortamı:** Gazebo Classic (ROS2 Humble uyumlu)
 - **Robot Modeli:** Unitree Go2
