@@ -16,7 +16,7 @@ Bu proje, Codeep Teknik Case çalışması kapsamında Unitree Go2 dört ayaklı
 mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src
 # Lütfen GitHub reponuzu klonlayın:
-# git clone <GITHUB_REPO_LINKI_BURAYA_GELECEK>
+git clone https://github.com/Eyupkoyun/EyupkoyunCase.git
 
 # Bağımlılıkların derlenmesi
 cd ~/ros2_ws
